@@ -42,7 +42,7 @@ services:
     deploy:
       replicas: 1
   couch:
-    image: couchdb:3.5.1@sha256:ccea1e8035bf7afd68336e24056a1ca9c1c46d7abe42da686322c0ac7218e5c2
+    image: couchdb:3.5.3@sha256:0ba6b4b8dd823232185fa2c7de04634b925be62f97c9b7cbece7dd9119470e17
     entrypoint: ['tini', '--', '/bin/bash', '/run/configure-couch.sh']
     volumes:
       - couch_data:/opt/couchdb/data
