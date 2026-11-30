@@ -259,7 +259,7 @@ libdeflater = "1.25.2"
 liblzma = { version = "0.4.6", features = ["static"] }
 libz-sys = { version = "1.1.20", default-features = false }
 log = { version = "0.4.28", features = ["kv"] }
-lsp-types = { package = "ls-types", version = "=0.0.3" }
+lsp-types = { package = "ls-types", version = "=0.0.6" }
 memchr = "2.7.4"
 mime = "0.3.16"
 monch = "=0.6.0"
